@@ -2,6 +2,8 @@
 
 Proof of concept drone using an Arduino Nano as a flight controller and LoRa transceivers for communications
 
+![Drone](./drone.jpg)
+
 ## Software requirements
 
 - Arduino IDE (V1.8 or newer)
